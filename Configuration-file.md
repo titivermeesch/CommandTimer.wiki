@@ -14,6 +14,7 @@
 This config will let every player execute a command (taking care of your server permission).
 {player} will be replaced by the current player name.
 You can change `gender: "player"` to `gender: "operator"`, that will execute the command as if the player has op.
+
 `
 tasks:
   "1":
@@ -21,6 +22,5 @@ tasks:
       - say Command 1 {player}
     seconds: 5
     gender: "player"
-
 `
 
