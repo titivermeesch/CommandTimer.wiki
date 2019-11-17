@@ -9,3 +9,18 @@
 | **onload**| Only let the command execute on server load  | **Boolean**  | onday: true  |
 | **random**| Choose a value to define the % chance that the command will be executed, this is needed so the command can be executed  | **Double**  | random: 0.5  |
 
+## See here some configuration file examples to get everything right
+
+This config will let every player execute a command (taking care of your server permission).
+{player} will be replaced by the current player name.
+You can change `gender: "player"` to `gender: "operator"`, that will execute the command as if the player has op.
+`
+tasks:
+  "1":
+    commands:
+      - say Command 1 {player}
+    seconds: 5
+    gender: "player"
+
+`
+
