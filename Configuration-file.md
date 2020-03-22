@@ -9,3 +9,18 @@
 | **onload**| Only let the command execute on server load (one time)  | **Boolean**  | onload: true  |
 | **random**| Choose a value to define the % chance that the command will be executed | **Double**  | random: 0.5  |
 
+# Structure
+
+Each task has a structure to create your own unique command tasks.
+Every task needs to be under the `tasks` element. This is how it should look : 
+
+```
+tasks:
+  my command:
+    command configuration here
+  test command 2
+    command configuration here
+  another command:
+    command configuration here
+```
+
