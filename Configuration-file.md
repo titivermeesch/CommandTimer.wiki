@@ -1,8 +1,3 @@
-| **gender**| Select the gender of the command. Default is console (Console/Operator/Player)  | **String**  | gender: 'operator'  |
-| **permission**| This permission will be needed for the player if you select player in gender  | **String**  | permission: 'example.commandtimer'  |
-| **onload**| Only let the command execute on server load (one time)  | **Boolean**  | onload: true  |
-| **random**| Choose a value to define the % chance that the command will be executed | **Double**  | random: 0.5  |
-
 # Structure
 
 Each task has a structure to create your own unique command tasks.
@@ -69,3 +64,51 @@ Specify the nature of the command. This may not be clear for everyone but the ne
 - PLAYER: Each player on the server will execute the specified commands
 - OPERATOR: Each player on the server will execute the specified commands as they are operator, be aware that this feature is not recommended if your server is unstable.
 
+```
+gender: CONSOLE
+```
+
+## Permission
+
+Require a permission for the command to be executed. This don't work with `gender: OPERATOR` for obvious reasons.
+This works for `gender: CONSOLE` if you add `perUser: true` on that task.
+
+```
+permission: multiverse.use.command
+```
+
+## Onload
+
+This will execute the commands on server load only, only once. It will not do anything after being executed once.
+
+```
+onload: true
+```
+
+## Random
+
+Specify a random value for the execution of the command. 0 means that the commands will never get executed, 1 means that the commands will always be executed. Following that logic, 0.5 means that there is a 50% chance that the commands are executed.
+
+```
+random: 0.5
+```
+
+## Per user
+
+This element is only applicable for `gender: CONSOLE`. This element will execute the command for each user according to other configuration elements like worlds or permission.
+
+```
+perUser: true
+```
+
+## Worlds
+
+Worlds in an array of world names. Limit the command execution to only execute in certain worlds. This works for `gender: PLAYER` and `gender: `OPERATOR` as well as `gender: CONSOLE` if you use `perUser: true` as explained above.
+
+```
+commands:
+  - say This will only be executed in the nether
+seconds: 5
+worlds:
+  - world_nether
+```
