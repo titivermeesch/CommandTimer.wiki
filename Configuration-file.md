@@ -60,12 +60,12 @@ seconds: 15
 
 Specify the nature of the command. This may not be clear for everyone but the next list should be clear : 
 
-- CONSOLE: Execute a command as console
-- PLAYER: Each player on the server will execute the specified commands
-- OPERATOR: Each player on the server will execute the specified commands as they are operator, be aware that this feature is not recommended if your server is unstable.
+- console: Execute a command as console
+- player: Each player on the server will execute the specified commands
+- operator: Each player on the server will execute the specified commands as they are operator, be aware that this feature is not recommended if your server is unstable.
 
 ```
-gender: CONSOLE
+gender: console
 ```
 
 ## Permission
