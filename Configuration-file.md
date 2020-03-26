@@ -5,11 +5,11 @@ Every task needs to be under the `tasks` element. This is how it should look :
 
 ```
 tasks:
-  my command:
+  my_command:
     command configuration here
-  test command 2
+  test_command_2
     command configuration here
-  another command:
+  another_command:
     command configuration here
 ```
 
