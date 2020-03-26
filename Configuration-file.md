@@ -112,3 +112,11 @@ seconds: 5
 worlds:
   - world_nether
 ```
+
+## Execution limit
+
+Sometimes you may want to execute your commands but only a few times, the number of executions can be limited with executionLimit.
+
+```
+executionLimit: 5
+```
