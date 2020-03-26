@@ -30,9 +30,9 @@ Time is an array element with multiple times in each. The command will be execut
 
 ```
 time: 
-  - 09:00:00
-  - 15:30:00
-  - 11:32:14
+  - "09:00:00"
+  - "15:30:00"
+  - "11:32:14"
 ```
 
 ## Days
