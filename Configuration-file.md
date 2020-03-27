@@ -120,3 +120,12 @@ Sometimes you may want to execute your commands but only a few times, the number
 ```
 executionLimit: 5
 ```
+
+## Use minecraft time
+
+Do you want to use the minecraft time instead of real life time? You can add useMinecraft time
+```
+time:
+  - "15:20"
+useMinecraftTime: true
+```
