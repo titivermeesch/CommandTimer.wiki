@@ -128,4 +128,6 @@ Do you want to use the minecraft time instead of real life time? You can add use
 time:
   - "15:20"
 useMinecraftTime: true
+worlds:
+  - world
 ```
