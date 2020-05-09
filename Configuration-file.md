@@ -26,13 +26,15 @@ commands:
 
 ## Time
 
-Time is an array element with multiple times in each. The command will be executed on each time in this array. The time is written in a 24h format and not AM/PM.
+Time is an array element with multiple times in each. The command will be executed on each time in this array. The time is written in a 24h format and not AM/PM. You can also use square brackets to create a time range, you can combine that with seconds.
 
 ```
 time: 
   - "09:00:00"
   - "15:30:00"
   - "11:32:14"
+  - [10:00:00-14:00:00]
+seconds: 40
 ```
 
 ## Days
@@ -131,3 +133,10 @@ useMinecraftTime: true
 worlds:
   - world
 ```
+
+## Execution conditions
+
+You can add different execution conditions on your commands, here are what you can use on your tasks:
+
+* minPlayers
+* maxPlayers
