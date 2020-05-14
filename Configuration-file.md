@@ -105,7 +105,7 @@ perUser: true
 
 ## Worlds
 
-Worlds in an array of world names. Limit the command execution to only execute in certain worlds. This works for `gender: PLAYER` and `gender: `OPERATOR` as well as `gender: CONSOLE` if you use `perUser: true` as explained above.
+Worlds in an array of world names. Limit the command execution to only execute in certain worlds. This works for `gender: PLAYER` and `gender: OPERATOR` as well as `gender: CONSOLE` if you use `perUser: true` as explained above.
 
 ```
 commands:
