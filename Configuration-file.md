@@ -1,3 +1,5 @@
+**This information is not valid for versions equal or superior to v5**
+
 # Structure
 
 Each task has a structure to create your own unique command tasks.
