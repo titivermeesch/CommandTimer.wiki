@@ -1,4 +1,7 @@
-Hello there,
+CMT comes with an extensive API to integrate other plugins within CommandTimer
 
-There are some usefull classes that you are free to use.
-Check **me.playbosswar.com.Tools** for more information
+## Creating an extension
+
+## Interacting with the core API
+
+Directly interacting with the core of CommandTimer is not very common but can be used to create interesting behaviour. The recommended way remains using extensions.
