@@ -12,4 +12,4 @@ Click on the **anvil** to create a fresh new task.
 
 ## Configuring a task
 
-If you didn't create a task yet, create one first
+If you didn't create a task yet, create one first by [following these steps](https://github.com/titivermeesch/CommandTimer/wiki/Getting-Started#creating-a-new-task)
