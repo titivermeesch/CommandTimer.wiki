@@ -1,4 +1,1 @@
-Welcome to the CommandTimer wiki!
-
-## Summary
-
+https://titivermeesch.github.io/CommandTimer/
